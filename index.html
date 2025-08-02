@@ -1,0 +1,80 @@
+<!DOCTYPE html><html lang="pt-MZ">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Segredo Natural das Moçambicanas</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #fff; color: #111; margin: 0; padding: 0; }
+    .alerta { background: #d32f2f; color: #fff; padding: 15px; text-align: center; font-weight: bold; font-size: 18px; }
+    .container { padding: 20px; max-width: 700px; margin: auto; text-align: center; }
+    h1 { font-size: 26px; color: #222; }
+    .destaque { color: #e53935; font-weight: bold; }
+    .sub { font-size: 18px; margin-top: 10px; color: #444; }
+    .video-container { margin-top: 20px; position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 10px; }
+    .video-container iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+    #botao-compra { 
+      display: none; 
+      margin: 30px auto; 
+      padding: 15px 30px; 
+      background: #e53935; 
+      color: #fff; 
+      border: none; 
+      font-size: 18px; 
+      border-radius: 8px; 
+      cursor: pointer; 
+      animation: pulsar 1.2s infinite; 
+    }
+    #botao-compra:hover { background: #c62828; }@keyframes pulsar {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.07); }
+  100% { transform: scale(1); }
+}
+
+.comentarios { margin: 40px auto; max-width: 700px; text-align: center; }
+.comentarios img { width: 100%; border-radius: 10px; }
+footer { font-size: 13px; color: #777; text-align: center; padding: 20px; background: #f9f9f9; }
+.aviso-video { font-size: 14px; color: #c62828; margin-top: 10px; font-style: italic; }
+
+  </style>
+</head>
+<body>  <div class="alerta">
+    ⚠️ Este vídeo vai ser removido. Tempo restante: <span id="timer">02:00:00</span>
+  </div>  <div class="container">
+    <h1><span class="destaque">Segredo proibido</span> está ajudando centenas de <span class="destaque">moçambicanas</span> a secar a barriga sem deixar de comer o que gostam...</h1>
+    <p class="sub">
+      Sem cortar o pão, sem correr quilômetros, e sem deixar de comer o que a tua mãe cozinha!
+    </p><div class="video-container">
+  <iframe src="https://player-vz-e0a6abc4-c61.tv.pandavideo.com/embed/?v=1461af74-b698-434f-a2c4-b59536850c57" frameborder="0" allowfullscreen></iframe>
+</div>
+<p class="aviso-video">(⚠️ Este vídeo causou revolta em nutricionistas... assista até o final antes que tirem do ar.)</p>
+
+<button id="botao-compra" onclick="window.location.href='https://pay.kuenha.com/084c1a1a-935b-4a23-9870-1a80fb8b72dc'">
+  QUERO APROVEITAR A PROMOÇÃO
+</button>
+
+  </div>  <div class="comentarios">
+    <img src="https://i.postimg.cc/25Dyjjwq/Screenshot-20250731-205054-Chrome.jpg" alt="Depoimentos reais">
+  </div>  <footer>
+    © Saúde Plena 2025 - Todos os direitos reservados.<br><br>
+    Este site não é afiliado ao Facebook nem a qualquer entidade do Facebook. Ao sair do Facebook, a responsabilidade não é deles, mas do nosso site. Nos empenhamos em indicar claramente e exibir todos os testes de produtos com resultados reais.
+  </footer>  <script>
+    // Timer de escassez (contagem regressiva real)
+    const timerElement = document.getElementById('timer');
+    let tempoRestante = 2 * 60 * 60; // 2 horas em segundos
+
+    function atualizarTimer() {
+      const horas = String(Math.floor(tempoRestante / 3600)).padStart(2, '0');
+      const minutos = String(Math.floor((tempoRestante % 3600) / 60)).padStart(2, '0');
+      const segundos = String(tempoRestante % 60).padStart(2, '0');
+      timerElement.textContent = `${horas}:${minutos}:${segundos}`;
+      if (tempoRestante > 0) tempoRestante--;
+    }
+    setInterval(atualizarTimer, 1000);
+    atualizarTimer();
+
+    // Mostrar botão após 4min33s (273 segundos)
+    setTimeout(() => {
+      document.getElementById('botao-compra').style.display = 'inline-block';
+    }, 273000);
+  </script></body>
+</html>
